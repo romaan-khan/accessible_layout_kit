@@ -1,6 +1,6 @@
 name: accessible_layout_kit
 description: "Accessibility audit helpers for Flutter: WCAG contrast ratios, minimum touch targets, and widgets that enforce accessible tap areas."
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/romaan-khan/accessible_layout_kit
 repository: https://github.com/romaan-khan/accessible_layout_kit
 issue_tracker: https://github.com/romaan-khan/accessible_layout_kit/issues
@@ -10,6 +10,7 @@ environment:
 topics:
   - accessibility
   - ui
+  - wcag
 dependencies:
   flutter:
     sdk: flutter
